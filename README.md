@@ -88,3 +88,8 @@ I'm a dedicated IT professional with expertise in network engineering, cybersecu
 <p align="center">
   <i>⚡ "Building secure, scalable, and innovative solutions for tomorrow's challenges"</i>
 </p>
+
+---
+
+© 2026 Abubakri Faaruq Adebowale (IbnAbubakri). All rights reserved.
+Faruqsuzay@gmail.com | +2349061345507
